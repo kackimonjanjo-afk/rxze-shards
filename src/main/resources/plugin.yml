@@ -1,0 +1,9 @@
+name: RyzeShards
+version: '1.0'
+main: de.ryze.RyzeShards
+api-version: '1.21'
+commands:
+  rshop: { description: Ryze Shop, usage: "/rshop", aliases: [ryzeshop] }
+  shards: { description: Ryze Shards, usage: "/shards [give|take|set <Spieler> <Anzahl>]", aliases: [ryze] }
+permissions:
+  ryze.shards.admin: { default: op }
