@@ -1,7 +1,7 @@
 # So bekommt man Ryze: alle X Minuten online
-minuten: 10
-ryze-pro-belohnung: 5
+minuten: 1
+ryze-pro-belohnung: 1
 preise:
-  pickaxe: 500
-  axt: 400
-  schaufel: 300
+  pickaxe: 1000
+  axt: 1000
+  schaufel: 600
