@@ -21,7 +21,7 @@ import java.io.File;
 import java.io.IOException;
 import java.util.*;
 
-public class RyzeShards extends JavaPlugin implements Listener {
+public class RyzeShards extends JavaPlugin implements Listener, java.util.function.ToLongFunction<UUID> {
     private YamlConfiguration data;
     private NamespacedKey key;
     private final Set<UUID> busy = new HashSet<>();
@@ -54,6 +54,10 @@ public class RyzeShards extends JavaPlugin implements Listener {
     }
 
     // ---------- Shards ----------
+    /** Fuer andere Plugins (Scoreboard): Ryze eines Spielers. */
+    @Override
+    public long applyAsLong(UUID id) { return shards(id); }
+
     private long shards(UUID id) { return data.getLong("shards." + id); }
 
     private void set(UUID id, long v) {
